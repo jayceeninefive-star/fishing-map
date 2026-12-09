@@ -1,9 +1,36 @@
 {
  "source": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/rss",
  "sourcePage": "https://wdfw.wa.gov/fishing/regulations/emergency-rules",
- "checkedAt": "2026-12-08T10:56:20+00:00",
+ "checkedAt": "2026-12-09T11:24:49+00:00",
  "note": "Copied from WDFW's emergency rules RSS feed (the newest ~30 notices). Older rules that are still in effect may not be in the feed.",
  "items": [
+  {
+   "title": "Marine Area 9 (Admiralty Inlet) and Marine Area 12 (Hood Canal) shellfish beaches update",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-9-admiralty-inlet-and-marine-area-12-hood-canal-shellfish-beaches-update-2026-12",
+   "published": "2026-12-08T17:02:34-08:00",
+   "effective": "Dec. 9, 2026.",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "openEnded": false,
+   "locations": "",
+   "action": "Returns all public shellfish beaches in Marine Area 9 (Admiralty Inlet) and Marine Area 12 (Hood Canal) to permanent seasons listed in the Washington Sport Fishing Rules pamphlet and on the WDFW Clam, mussel, and oyster harvest webpage .",
+   "species": "Clams, mussels, and oysters.",
+   "closure": false,
+   "waters": [
+    {
+     "name": "Admiralty Inlet",
+     "county": null
+    },
+    {
+     "name": "Hood Canal",
+     "county": null
+    }
+   ],
+   "marineAreas": [
+    "9",
+    "12"
+   ]
+  },
   {
    "title": "Razor clam digs approved for Mocrocks, Copalis, and Twin Harbors beaches Dec. 5–11",
    "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/razor-clam-digs-approved-mocrocks-copalis-and-twin-harbors-beaches-dec-5-11-2026-12",
@@ -180,32 +207,6 @@
    "closure": false,
    "waters": [],
    "marineAreas": []
-  },
-  {
-   "title": "Chum retention opens in deep South Sound, Kennedy Creek, and Carr Inlet",
-   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/chum-retention-opens-deep-south-sound-kennedy-creek-and-carr-inlet-2026-11",
-   "published": "2026-11-17T10:22:07-08:00",
-   "effective": "Immediately, through Dec. 7, 2026.",
-   "start": "2026-11-17",
-   "end": "2026-12-07",
-   "openEnded": false,
-   "locations": "",
-   "action": "Opens chum salmon retention within portions of Marine Area 13 and Kennedy Creek.",
-   "species": "Chum salmon.",
-   "closure": false,
-   "waters": [
-    {
-     "name": "Kennedy Creek",
-     "county": null
-    },
-    {
-     "name": "Carr Inlet",
-     "county": null
-    }
-   ],
-   "marineAreas": [
-    "13"
-   ]
   },
   {
    "title": "Lower Columbia River steelhead fishery update",
