@@ -1,9 +1,81 @@
 {
  "source": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/rss",
  "sourcePage": "https://wdfw.wa.gov/fishing/regulations/emergency-rules",
- "checkedAt": "2026-12-11T09:15:48+00:00",
+ "checkedAt": "2026-12-12T02:34:22+00:00",
  "note": "Copied from WDFW's emergency rules RSS feed (the newest ~30 notices). Older rules that are still in effect may not be in the feed.",
  "items": [
+  {
+   "title": "Clearwater River to reopen for game fish",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/clearwater-river-reopen-game-fish-2026-12",
+   "published": "2026-12-11T12:16:29-08:00",
+   "effective": "Dec. 16, 2026–March 31, 2027",
+   "start": "2026-12-16",
+   "end": "2027-03-31",
+   "openEnded": false,
+   "locations": "Clearwater River (Jefferson County) from the mouth to Snahapish River.",
+   "action": "Returns fishing to permanent rules listed in the Washington Sport Fishing Rules , except adds Selective Gear Rules with only one single-point hook allowed beginning Dec. 16.",
+   "species": "Game fish.",
+   "closure": false,
+   "waters": [
+    {
+     "name": "Clearwater River",
+     "county": "Jefferson"
+    },
+    {
+     "name": "Snahapish River",
+     "county": null
+    }
+   ],
+   "marineAreas": []
+  },
+  {
+   "title": "Quillayute River system update",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/quillayute-river-system-update-2026-12",
+   "published": "2026-12-11T12:14:24-08:00",
+   "effective": "Dec. 16–31, 2026.",
+   "start": "2026-12-16",
+   "end": "2026-12-31",
+   "openEnded": false,
+   "locations": "",
+   "action": "Returns Quillayute River and major tributaries to permanent rules beginning Dec. 16 as listed in the Washington Sport Fishing Rules , except prohibits the use of bait in the Sol Duc, Quillayute, and Dickey rivers, and in the Bogachiel River upstream of the confluence with Mill Creek.",
+   "species": "Game fish.",
+   "closure": false,
+   "waters": [
+    {
+     "name": "Quillayute River",
+     "county": null
+    },
+    {
+     "name": "Bogachiel River",
+     "county": null
+    },
+    {
+     "name": "Mill Creek",
+     "county": null
+    }
+   ],
+   "marineAreas": []
+  },
+  {
+   "title": "Willapa Bay tributaries reopen to gamefish and mark selective salmon fisheries",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/willapa-bay-tributaries-reopen-gamefish-and-mark-selective-salmon-fisheries-2026-12",
+   "published": "2026-12-11T12:11:22-08:00",
+   "effective": "Dec. 16, 2026–March 31, 2027.",
+   "start": "2026-12-16",
+   "end": "2027-03-31",
+   "openEnded": false,
+   "locations": "",
+   "action": "Returns game fish seasons to permanent rules listed in the Washington Sport Fishing Rules . Opens salmon seasons with a reduced salmon adult daily limit. Implements Selective Gear Rules in all open areas where not already in effect by permanent rules.",
+   "species": "All species.",
+   "closure": false,
+   "waters": [
+    {
+     "name": "Willapa Bay",
+     "county": null
+    }
+   ],
+   "marineAreas": []
+  },
   {
    "title": "Marine Area 9 (Admiralty Inlet) and Marine Area 12 (Hood Canal) shellfish beaches update",
    "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-9-admiralty-inlet-and-marine-area-12-hood-canal-shellfish-beaches-update-2026-12",
@@ -449,26 +521,6 @@
     "8-1",
     "8-2"
    ]
-  },
-  {
-   "title": "Quillayute River reopens to fishing with reduced retention limits and no bait",
-   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/quillayute-river-reopens-fishing-reduced-retention-limits-and-no-bait-2026-10",
-   "published": "2026-10-05T16:40:16-07:00",
-   "effective": "Oct. 6, 2026, until further notice.",
-   "start": "2026-10-06",
-   "end": null,
-   "openEnded": true,
-   "locations": "Quillayute River (Clallam County), from Olympic National Park boundary upstream to confluence of Sol Duc and Bogachiel rivers.",
-   "action": "Reopens fishing in the Quillayute River with reduced salmon retention limits and prohibits bait for all species.",
-   "species": "All species.",
-   "closure": false,
-   "waters": [
-    {
-     "name": "Quillayute River",
-     "county": "Clallam"
-    }
-   ],
-   "marineAreas": []
   },
   {
    "title": "Some areas of Puget Sound reopening for late-season recreational crab fishing",
