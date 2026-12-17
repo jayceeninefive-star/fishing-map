@@ -1,9 +1,29 @@
 {
  "source": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/rss",
  "sourcePage": "https://wdfw.wa.gov/fishing/regulations/emergency-rules",
- "checkedAt": "2026-12-16T19:27:45+00:00",
+ "checkedAt": "2026-12-17T01:47:12+00:00",
  "note": "Copied from WDFW's emergency rules RSS feed (the newest ~30 notices). Older rules that are still in effect may not be in the feed.",
  "items": [
+  {
+   "title": "A portion of Stevens Creek closes to fishing Dec. 17",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/portion-stevens-creek-closes-fishing-dec-17-2026-12",
+   "published": "2026-12-16T16:46:39-08:00",
+   "effective": "Dec. 17, 2026, until further notice",
+   "start": "2026-12-17",
+   "end": null,
+   "openEnded": true,
+   "locations": "From the WDFW hatchery outlet to the U.S. Highway 101 Bridge",
+   "action": "Closes all fishing",
+   "species": "Game fish",
+   "closure": true,
+   "waters": [
+    {
+     "name": "Stevens Creek",
+     "county": null
+    }
+   ],
+   "marineAreas": []
+  },
   {
    "title": "Clearwater River to reopen for game fish",
    "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/clearwater-river-reopen-game-fish-2026-12",
@@ -236,21 +256,6 @@
    "marineAreas": []
   },
   {
-   "title": "Lower Calawah and Bogachiel rivers to open for game fish",
-   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/lower-calawah-and-bogachiel-rivers-open-game-fish-2026-11",
-   "published": "2026-11-20T12:05:02-08:00",
-   "effective": "Nov. 23, 2026, until further notice",
-   "start": "2026-11-23",
-   "end": null,
-   "openEnded": true,
-   "locations": "",
-   "action": "Returns game fish seasons to permanent rules listed in the Washington Sport Fishing Rules in portions of the Calawah and Bogachiel rivers. Salmon fishing remains closed. “All species” rules, including gear restrictions, are in effect as listed in the Washington Sport Fishing Rules .",
-   "species": "All species",
-   "closure": false,
-   "waters": [],
-   "marineAreas": []
-  },
-  {
    "title": "Fishing seasons to reopen on Naselle and Willapa rivers",
    "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/fishing-seasons-reopen-naselle-and-willapa-rivers-2026-11",
    "published": "2026-11-20T12:03:07-08:00",
@@ -358,26 +363,6 @@
    "marineAreas": []
   },
   {
-   "title": "Willapa Bay freshwater tributaries close to all recreational fishing",
-   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/willapa-bay-freshwater-tributaries-close-all-recreational-fishing-2026-10",
-   "published": "2026-10-21T15:49:27-07:00",
-   "effective": "Oct. 24, 2026, until further notice.",
-   "start": "2026-10-24",
-   "end": null,
-   "openEnded": true,
-   "locations": "",
-   "action": "Closes all fishing.",
-   "species": "All species.",
-   "closure": false,
-   "waters": [
-    {
-     "name": "Willapa Bay",
-     "county": null
-    }
-   ],
-   "marineAreas": []
-  },
-  {
    "title": "Marine Area 2-1 (Willapa Bay) to close to all recreational fishing",
    "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10",
    "published": "2026-10-21T15:46:33-07:00",
@@ -445,41 +430,6 @@
     {
      "name": "Grays Harbor",
      "county": null
-    }
-   ],
-   "marineAreas": []
-  },
-  {
-   "title": "Hoh and Quillayute watersheds closing to all fishing",
-   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/hoh-and-quillayute-watersheds-closing-all-fishing-2026-10",
-   "published": "2026-10-16T15:37:49-07:00",
-   "effective": "Oct. 19, 2026, until further notice.",
-   "start": "2026-10-19",
-   "end": null,
-   "openEnded": true,
-   "locations": "",
-   "action": "Closes all fishing.",
-   "species": "All species.",
-   "closure": true,
-   "waters": [],
-   "marineAreas": []
-  },
-  {
-   "title": "Clearwater River to close to all fishing",
-   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/clearwater-river-close-all-fishing-2026-10",
-   "published": "2026-10-15T13:12:24-07:00",
-   "effective": "Oct. 16, 2026, until further notice.",
-   "start": "2026-10-16",
-   "end": null,
-   "openEnded": true,
-   "locations": "Clearwater River (Jefferson County) from the mouth upstream.",
-   "action": "Closes all fishing on the Clearwater River.",
-   "species": "All species.",
-   "closure": true,
-   "waters": [
-    {
-     "name": "Clearwater River",
-     "county": "Jefferson"
     }
    ],
    "marineAreas": []
@@ -599,30 +549,6 @@
    "waters": [
     {
      "name": "Snake River",
-     "county": null
-    }
-   ],
-   "marineAreas": []
-  },
-  {
-   "title": "Green (Duwamish) River Chinook retention closed",
-   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/green-duwamish-river-chinook-retention-closed-2026-08",
-   "published": "2026-08-17T16:41:22-07:00",
-   "effective": "Aug. 20, 2026, until further notice.",
-   "start": "2026-08-20",
-   "end": null,
-   "openEnded": true,
-   "locations": "Green (Duwamish) River from Tukwila International Boulevard/Old Highway 99 to the South 212 th Street Bridge.",
-   "action": "Closes Chinook salmon retention.",
-   "species": "Chinook salmon.",
-   "closure": false,
-   "waters": [
-    {
-     "name": "Green River",
-     "county": null
-    },
-    {
-     "name": "Duwamish River",
      "county": null
     }
    ],
