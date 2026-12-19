@@ -1,9 +1,69 @@
 {
  "source": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/rss",
  "sourcePage": "https://wdfw.wa.gov/fishing/regulations/emergency-rules",
- "checkedAt": "2026-12-18T19:46:00+00:00",
+ "checkedAt": "2026-12-19T00:30:20+00:00",
  "note": "Copied from WDFW's emergency rules RSS feed (the newest ~30 notices). Older rules that are still in effect may not be in the feed.",
  "items": [
+  {
+   "title": "Sturgeon retention delayed in John Day Pool until Feb. 1",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-delayed-john-day-pool-until-feb-1-2026-12",
+   "published": "2026-12-18T15:57:18-08:00",
+   "effective": "",
+   "start": null,
+   "end": null,
+   "openEnded": false,
+   "locations": "Columbia River, from John Day Dam to McNary Dam and all adjacent Washington tributaries.",
+   "action": "Closes sturgeon retention in Jan. and April.",
+   "species": null,
+   "closure": false,
+   "waters": [
+    {
+     "name": "Columbia River",
+     "county": null
+    }
+   ],
+   "marineAreas": []
+  },
+  {
+   "title": "Sturgeon retention closes in The Dalles Pool",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-closes-dalles-pool-2026-12",
+   "published": "2026-12-18T15:56:16-08:00",
+   "effective": "Jan. 1, 2027, until further notice.",
+   "start": "2027-01-01",
+   "end": null,
+   "openEnded": true,
+   "locations": "Columbia River, from The Dalles Dam to John Day Dam and all adjacent Washington tributaries.",
+   "action": "Closes sturgeon retention.",
+   "species": null,
+   "closure": false,
+   "waters": [
+    {
+     "name": "Dalles Pool Columbia River",
+     "county": null
+    }
+   ],
+   "marineAreas": []
+  },
+  {
+   "title": "Sturgeon retention closes in Bonneville Pool",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-closes-bonneville-pool-2026-12",
+   "published": "2026-12-18T15:55:16-08:00",
+   "effective": "Jan. 1, 2027, until further notice.",
+   "start": "2027-01-01",
+   "end": null,
+   "openEnded": true,
+   "locations": "Columbia River, from Bonneville Dam to The Dalles Dam and all adjacent Washington tributaries.",
+   "action": "Closes sturgeon retention.",
+   "species": null,
+   "closure": false,
+   "waters": [
+    {
+     "name": "Bonneville Pool Columbia River",
+     "county": null
+    }
+   ],
+   "marineAreas": []
+  },
   {
    "title": "A portion of Stevens Creek closes to fishing Dec. 17",
    "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/portion-stevens-creek-closes-fishing-dec-17-2026-12",
