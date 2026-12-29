@@ -1,9 +1,24 @@
 {
  "source": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/rss",
  "sourcePage": "https://wdfw.wa.gov/fishing/regulations/emergency-rules",
- "checkedAt": "2026-12-28T22:29:19+00:00",
+ "checkedAt": "2026-12-29T23:40:03+00:00",
  "note": "Copied from WDFW's emergency rules RSS feed (the newest ~30 notices). Older rules that are still in effect may not be in the feed.",
  "items": [
+  {
+   "title": "Razor clam digs approved for Jan. 5–10 at Mocrocks, Copalis, and Twin Harbors beaches",
+   "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/razor-clam-digs-approved-jan-5-10-mocrocks-copalis-and-twin-harbors-beaches-2026-12",
+   "published": "2026-12-29T13:50:55-08:00",
+   "effective": "Jan. 5–10, 2027.",
+   "start": "2027-01-05",
+   "end": "2027-01-10",
+   "openEnded": false,
+   "locations": "",
+   "action": "Opens Razor clam seasons for Mocrocks, Copalis, and Twin Harbors beaches.",
+   "species": "Razor Clams.",
+   "closure": false,
+   "waters": [],
+   "marineAreas": []
+  },
   {
    "title": "Sturgeon retention delayed in John Day Pool until Feb. 1",
    "link": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-delayed-john-day-pool-until-feb-1-2026-12",
